@@ -1,10 +1,16 @@
-#Write a program to check how many times a character is repeated in a word?
-
-Sentence=input("Enter any sentence")
-charfind=input(input("Enter the charachter"))
-count=0
-length=len(Sentence)
-for i in range (0,length):
-    if Sentence[i]==charfind:
-       count=count+1
-print("the number of accurence of char find is",count)
+#Write a program to print all the prime numbers which come in the range entered by the user?
+start=int(input("Enter the starting range"))
+end=int(input("Enter the ending range"))
+for i in range (start,end+1):
+    # checkinng this becouse prime number are always grater than1 
+    if i>1:
+        for j in range (2,i):
+            if i%j==0:
+                break
+        else:
+            print(" a prime number",i)
+                
+            
+            
+        
+        
